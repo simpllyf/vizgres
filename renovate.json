@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "packageRules": [
+    {
+      "description": "hold until 2027-01-16: rustls 0.23.49 deprecates ClientConfig::builder() and the ring provider; the only non-deprecated path needs switching the TLS backend to aws-lc-rs",
+      "matchPackageNames": ["rustls"],
+      "allowedVersions": "<0.23.49"
+    }
+  ]
+}
